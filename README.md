@@ -1,5 +1,7 @@
 # Fall Foliage Tracker — Europe
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=europe-fall-foliage)
+
 Where the leaves are turning across Europe, and when each region is expected to
 peak. Open the page, tap the map, get an answer.
 
